@@ -1,0 +1,344 @@
+[
+    {
+        "driver": "sqlite",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [],
+        "include_trashed": true,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"posts_slug_slug_unique\" on \"posts\" (\"slug\")"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "sqlite",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [
+            "team_id"
+        ],
+        "include_trashed": true,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"posts_slug_slug_unique\" on \"posts\" (\"team_id\", \"slug\")"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "sqlite",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [],
+        "include_trashed": false,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"posts_slug_slug_unique\" on \"posts\" (\"slug\") where \"deleted_at\" is null"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "sqlite",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [
+            "team_id",
+            "shop_id"
+        ],
+        "include_trashed": false,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"posts_slug_slug_unique\" on \"posts\" (\"team_id\", \"shop_id\", \"slug\") where \"deleted_at\" is null"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "sqlite",
+        "table": "topics",
+        "column": "slug",
+        "storage": "locale_map",
+        "scope": [],
+        "include_trashed": true,
+        "locales": [
+            "en",
+            "sk",
+            "pt-BR"
+        ],
+        "indexes": [
+            {
+                "name": "topics_slug_en_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_en_slug_unique\" on \"topics\" (json_extract(\"slug\", '$.\"en\"'))"
+                ]
+            },
+            {
+                "name": "topics_slug_sk_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_sk_slug_unique\" on \"topics\" (json_extract(\"slug\", '$.\"sk\"'))"
+                ]
+            },
+            {
+                "name": "topics_slug_pt_br_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_pt_br_slug_unique\" on \"topics\" (json_extract(\"slug\", '$.\"pt-BR\"'))"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "sqlite",
+        "table": "topics",
+        "column": "slug",
+        "storage": "locale_map",
+        "scope": [
+            "shop_id"
+        ],
+        "include_trashed": false,
+        "locales": [
+            "en",
+            "sk"
+        ],
+        "indexes": [
+            {
+                "name": "topics_slug_en_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_en_slug_unique\" on \"topics\" (\"shop_id\", json_extract(\"slug\", '$.\"en\"')) where \"deleted_at\" is null"
+                ]
+            },
+            {
+                "name": "topics_slug_sk_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_sk_slug_unique\" on \"topics\" (\"shop_id\", json_extract(\"slug\", '$.\"sk\"')) where \"deleted_at\" is null"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "sqlite",
+        "table": "a_very_long_table_name_for_products_in_the_shop",
+        "column": "localized_slug",
+        "storage": "locale_map",
+        "scope": [],
+        "include_trashed": true,
+        "locales": [
+            "en"
+        ],
+        "indexes": [
+            {
+                "name": "a_very_long_table_name_for_products_in_the_shop_loc_15dbccce",
+                "statements": [
+                    "create unique index if not exists \"a_very_long_table_name_for_products_in_the_shop_loc_15dbccce\" on \"a_very_long_table_name_for_products_in_the_shop\" (json_extract(\"localized_slug\", '$.\"en\"'))"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "pgsql",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [],
+        "include_trashed": true,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"posts_slug_slug_unique\" on \"posts\" (\"slug\")"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "pgsql",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [
+            "team_id"
+        ],
+        "include_trashed": true,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"posts_slug_slug_unique\" on \"posts\" (\"team_id\", \"slug\")"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "pgsql",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [],
+        "include_trashed": false,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"posts_slug_slug_unique\" on \"posts\" (\"slug\") where \"deleted_at\" is null"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "pgsql",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [
+            "team_id",
+            "shop_id"
+        ],
+        "include_trashed": false,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"posts_slug_slug_unique\" on \"posts\" (\"team_id\", \"shop_id\", \"slug\") where \"deleted_at\" is null"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "pgsql",
+        "table": "topics",
+        "column": "slug",
+        "storage": "locale_map",
+        "scope": [],
+        "include_trashed": true,
+        "locales": [
+            "en",
+            "sk",
+            "pt-BR"
+        ],
+        "indexes": [
+            {
+                "name": "topics_slug_en_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_en_slug_unique\" on \"topics\" ((\"slug\"->>'en'))"
+                ]
+            },
+            {
+                "name": "topics_slug_sk_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_sk_slug_unique\" on \"topics\" ((\"slug\"->>'sk'))"
+                ]
+            },
+            {
+                "name": "topics_slug_pt_br_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_pt_br_slug_unique\" on \"topics\" ((\"slug\"->>'pt-BR'))"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "pgsql",
+        "table": "topics",
+        "column": "slug",
+        "storage": "locale_map",
+        "scope": [
+            "shop_id"
+        ],
+        "include_trashed": false,
+        "locales": [
+            "en",
+            "sk"
+        ],
+        "indexes": [
+            {
+                "name": "topics_slug_en_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_en_slug_unique\" on \"topics\" (\"shop_id\", (\"slug\"->>'en')) where \"deleted_at\" is null"
+                ]
+            },
+            {
+                "name": "topics_slug_sk_slug_unique",
+                "statements": [
+                    "create unique index if not exists \"topics_slug_sk_slug_unique\" on \"topics\" (\"shop_id\", (\"slug\"->>'sk')) where \"deleted_at\" is null"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "pgsql",
+        "table": "a_very_long_table_name_for_products_in_the_shop",
+        "column": "localized_slug",
+        "storage": "locale_map",
+        "scope": [],
+        "include_trashed": true,
+        "locales": [
+            "en"
+        ],
+        "indexes": [
+            {
+                "name": "a_very_long_table_name_for_products_in_the_shop_loc_15dbccce",
+                "statements": [
+                    "create unique index if not exists \"a_very_long_table_name_for_products_in_the_shop_loc_15dbccce\" on \"a_very_long_table_name_for_products_in_the_shop\" ((\"localized_slug\"->>'en'))"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "mysql",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [],
+        "include_trashed": true,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "alter table `posts` add unique index `posts_slug_slug_unique` (`slug`)"
+                ]
+            }
+        ]
+    },
+    {
+        "driver": "mysql",
+        "table": "posts",
+        "column": "slug",
+        "storage": "string",
+        "scope": [
+            "team_id"
+        ],
+        "include_trashed": true,
+        "locales": [],
+        "indexes": [
+            {
+                "name": "posts_slug_slug_unique",
+                "statements": [
+                    "alter table `posts` add unique index `posts_slug_slug_unique` (`team_id`, `slug`)"
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,112 @@
+{
+    "slug_history": {
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": true
+            },
+            {
+                "name": "sluggable_type",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "sluggable_id",
+                "type": "integer",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "column",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "locale",
+                "type": "varchar",
+                "nullable": false,
+                "default": "''",
+                "auto_increment": false
+            },
+            {
+                "name": "slug",
+                "type": "varchar",
+                "nullable": false,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "created_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "updated_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            },
+            {
+                "name": "deleted_at",
+                "type": "datetime",
+                "nullable": true,
+                "default": null,
+                "auto_increment": false
+            }
+        ],
+        "indexes": [
+            {
+                "name": "primary",
+                "columns": [
+                    "id"
+                ],
+                "unique": true,
+                "primary": true
+            },
+            {
+                "name": "slug_history_entry_unique",
+                "columns": [
+                    "sluggable_type",
+                    "sluggable_id",
+                    "column",
+                    "locale",
+                    "slug"
+                ],
+                "unique": true,
+                "primary": false
+            },
+            {
+                "name": "slug_history_lookup_index",
+                "columns": [
+                    "sluggable_type",
+                    "column",
+                    "locale",
+                    "slug"
+                ],
+                "unique": false,
+                "primary": false
+            },
+            {
+                "name": "slug_history_sluggable_type_sluggable_id_index",
+                "columns": [
+                    "sluggable_type",
+                    "sluggable_id"
+                ],
+                "unique": false,
+                "primary": false
+            }
+        ],
+        "foreign_keys": []
+    }
+}

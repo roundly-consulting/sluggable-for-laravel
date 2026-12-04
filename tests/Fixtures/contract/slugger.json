@@ -1,0 +1,3059 @@
+{
+    "ascii": [
+        {
+            "input": "Hello World",
+            "language": "en",
+            "expected": "Hello World"
+        },
+        {
+            "input": "hello world",
+            "language": "en",
+            "expected": "hello world"
+        },
+        {
+            "input": "  padded  ",
+            "language": "en",
+            "expected": "  padded  "
+        },
+        {
+            "input": "MiXeD CaSe",
+            "language": "en",
+            "expected": "MiXeD CaSe"
+        },
+        {
+            "input": "Title: With, Punctuation!",
+            "language": "en",
+            "expected": "Title: With, Punctuation!"
+        },
+        {
+            "input": "123 456",
+            "language": "en",
+            "expected": "123 456"
+        },
+        {
+            "input": "100% pure",
+            "language": "en",
+            "expected": "100% pure"
+        },
+        {
+            "input": "Price: $5.00",
+            "language": "en",
+            "expected": "Price: $5.00"
+        },
+        {
+            "input": "x/y?z#w",
+            "language": "en",
+            "expected": "x/y?z#w"
+        },
+        {
+            "input": "a_b-c d",
+            "language": "en",
+            "expected": "a_b-c d"
+        },
+        {
+            "input": "--leading and trailing--",
+            "language": "en",
+            "expected": "--leading and trailing--"
+        },
+        {
+            "input": "multiple   spaces",
+            "language": "en",
+            "expected": "multiple   spaces"
+        },
+        {
+            "input": "dots.and.dots",
+            "language": "en",
+            "expected": "dots.and.dots"
+        },
+        {
+            "input": "under_score",
+            "language": "en",
+            "expected": "under_score"
+        },
+        {
+            "input": "tilde~tilde",
+            "language": "en",
+            "expected": "tilde~tilde"
+        },
+        {
+            "input": "a--b__c..d~~e",
+            "language": "en",
+            "expected": "a--b__c..d~~e"
+        },
+        {
+            "input": "-_-",
+            "language": "en",
+            "expected": "-_-"
+        },
+        {
+            "input": " - ",
+            "language": "en",
+            "expected": " - "
+        },
+        {
+            "input": "@home",
+            "language": "en",
+            "expected": "@home"
+        },
+        {
+            "input": "me@example.com",
+            "language": "en",
+            "expected": "me@example.com"
+        },
+        {
+            "input": "Tom & Jerry",
+            "language": "en",
+            "expected": "Tom & Jerry"
+        },
+        {
+            "input": "C++ & C#",
+            "language": "en",
+            "expected": "C++ & C#"
+        },
+        {
+            "input": "rock'n'roll",
+            "language": "en",
+            "expected": "rock'n'roll"
+        },
+        {
+            "input": "\"quoted\"",
+            "language": "en",
+            "expected": "\"quoted\""
+        },
+        {
+            "input": "(parens) [brackets] {braces}",
+            "language": "en",
+            "expected": "(parens) [brackets] {braces}"
+        },
+        {
+            "input": "###",
+            "language": "en",
+            "expected": "###"
+        },
+        {
+            "input": "",
+            "language": "en",
+            "expected": ""
+        },
+        {
+            "input": "   ",
+            "language": "en",
+            "expected": "   "
+        },
+        {
+            "input": "-",
+            "language": "en",
+            "expected": "-"
+        },
+        {
+            "input": "_",
+            "language": "en",
+            "expected": "_"
+        },
+        {
+            "input": "Žltý kôň úpel ďábelské ódy",
+            "language": "en",
+            "expected": "Zlty kon upel dabelske ody"
+        },
+        {
+            "input": "Červená stolička",
+            "language": "en",
+            "expected": "Cervena stolicka"
+        },
+        {
+            "input": "Ľudovít Štúr",
+            "language": "en",
+            "expected": "Ludovit Stur"
+        },
+        {
+            "input": "Dĺžeň a mäkčeň",
+            "language": "en",
+            "expected": "Dlzen a makcen"
+        },
+        {
+            "input": "Príliš žluťoučký kůň",
+            "language": "en",
+            "expected": "Prilis zlutoucky kun"
+        },
+        {
+            "input": "Łódź Gdańsk Kraków",
+            "language": "en",
+            "expected": "Lodz Gdansk Krakow"
+        },
+        {
+            "input": "Árvíztűrő tükörfúrógép",
+            "language": "en",
+            "expected": "Arvizturo tukorfurogep"
+        },
+        {
+            "input": "Grüße aus Köln",
+            "language": "en",
+            "expected": "Grusse aus Koln"
+        },
+        {
+            "input": "Straße",
+            "language": "en",
+            "expected": "Strasse"
+        },
+        {
+            "input": "Äpfel Öl Übel äöüß",
+            "language": "en",
+            "expected": "Apfel Ol Ubel aouss"
+        },
+        {
+            "input": "Ålesund Ørsted Æble",
+            "language": "en",
+            "expected": "Alesund Orsted AEble"
+        },
+        {
+            "input": "Émile Zola",
+            "language": "en",
+            "expected": "Emile Zola"
+        },
+        {
+            "input": "naïve café",
+            "language": "en",
+            "expected": "naive cafe"
+        },
+        {
+            "input": "Crème brûlée",
+            "language": "en",
+            "expected": "Creme brulee"
+        },
+        {
+            "input": "São Paulo",
+            "language": "en",
+            "expected": "Sao Paulo"
+        },
+        {
+            "input": "İstanbul ığdır",
+            "language": "en",
+            "expected": "Istanbul igdir"
+        },
+        {
+            "input": "Đorđe Čačak",
+            "language": "en",
+            "expected": "Dorde Cacak"
+        },
+        {
+            "input": "Țară și șosea",
+            "language": "en",
+            "expected": "Tara si sosea"
+        },
+        {
+            "input": "Ąžuolas ėglė",
+            "language": "en",
+            "expected": "Azuolas egle"
+        },
+        {
+            "input": "Rīga Ķemeri",
+            "language": "en",
+            "expected": "Riga kemeri"
+        },
+        {
+            "input": "Привет мир",
+            "language": "en",
+            "expected": "Privet mir"
+        },
+        {
+            "input": "Съешь же ещё этих мягких булок",
+            "language": "en",
+            "expected": "Siees ze eshhe etix miagkix bulok"
+        },
+        {
+            "input": "Київ Ґанок їжак",
+            "language": "en",
+            "expected": "Kiyiv Ganok yizak"
+        },
+        {
+            "input": "Ελληνικά",
+            "language": "en",
+            "expected": "Ellinika"
+        },
+        {
+            "input": "ΟΔΟΣ οδός",
+            "language": "en",
+            "expected": "ODOS odos"
+        },
+        {
+            "input": "Ψυχή ευχή",
+            "language": "en",
+            "expected": "Psikhi efkhi"
+        },
+        {
+            "input": "Здраво Србијо",
+            "language": "en",
+            "expected": "Zdravo Srbijo"
+        },
+        {
+            "input": "Ђорђе Шћепан",
+            "language": "en",
+            "expected": "Djordje Scepan"
+        },
+        {
+            "input": "北京 Beijing",
+            "language": "en",
+            "expected": " Beijing"
+        },
+        {
+            "input": "日本語のテキスト",
+            "language": "en",
+            "expected": ""
+        },
+        {
+            "input": "東京タワー",
+            "language": "en",
+            "expected": ""
+        },
+        {
+            "input": "カタカナ ひらがな",
+            "language": "en",
+            "expected": " "
+        },
+        {
+            "input": "한국어 텍스트",
+            "language": "en",
+            "expected": " "
+        },
+        {
+            "input": "中文 汉字 漢字",
+            "language": "en",
+            "expected": "  "
+        },
+        {
+            "input": "عربي النص",
+            "language": "en",
+            "expected": "aarby alns"
+        },
+        {
+            "input": "שלום עולם",
+            "language": "en",
+            "expected": " "
+        },
+        {
+            "input": "ภาษาไทย",
+            "language": "en",
+            "expected": ""
+        },
+        {
+            "input": "हिन्दी पाठ",
+            "language": "en",
+            "expected": "HaNaTha PaTha"
+        },
+        {
+            "input": "Tiếng Việt có dấu",
+            "language": "en",
+            "expected": "Tieng Viet co dau"
+        },
+        {
+            "input": "Հայերեն",
+            "language": "en",
+            "expected": "Hayeren"
+        },
+        {
+            "input": "ქართული",
+            "language": "en",
+            "expected": "qartuli"
+        },
+        {
+            "input": "😀 smile ❤",
+            "language": "en",
+            "expected": " smile "
+        },
+        {
+            "input": "👍",
+            "language": "en",
+            "expected": ""
+        },
+        {
+            "input": "👍🏽 thumbs",
+            "language": "en",
+            "expected": " thumbs"
+        },
+        {
+            "input": "🇸🇰 flag",
+            "language": "en",
+            "expected": " flag"
+        },
+        {
+            "input": "😀👍🏽🇸🇰",
+            "language": "en",
+            "expected": ""
+        },
+        {
+            "input": "€ £ ¥ © ® ™",
+            "language": "en",
+            "expected": "EUR PS YEN   "
+        },
+        {
+            "input": "½ pint ¾ ²³",
+            "language": "en",
+            "expected": " pint  23"
+        },
+        {
+            "input": "x²³½",
+            "language": "en",
+            "expected": "x23"
+        },
+        {
+            "input": "ﬁnancial ﬂow",
+            "language": "en",
+            "expected": "financial flow"
+        },
+        {
+            "input": "① ② ③",
+            "language": "en",
+            "expected": "  "
+        },
+        {
+            "input": "Ｆｕｌｌｗｉｄｔｈ",
+            "language": "en",
+            "expected": ""
+        },
+        {
+            "input": "㍻ ㌀",
+            "language": "en",
+            "expected": " "
+        },
+        {
+            "input": "Ⅻ roman",
+            "language": "en",
+            "expected": " roman"
+        },
+        {
+            "input": "١٢٣ digits",
+            "language": "en",
+            "expected": "123 digits"
+        },
+        {
+            "input": "ǅ ǈ ǋ",
+            "language": "en",
+            "expected": " Lj Nj"
+        },
+        {
+            "input": "ß ẞ ĳ Ĳ",
+            "language": "en",
+            "expected": "ss SS ij IJ"
+        },
+        {
+            "input": "école",
+            "language": "en",
+            "expected": "ecole"
+        },
+        {
+            "input": "J̈ohn",
+            "language": "en",
+            "expected": "John"
+        },
+        {
+            "input": "zero​width",
+            "language": "en",
+            "expected": "zero width"
+        },
+        {
+            "input": "bidi‮reversed",
+            "language": "en",
+            "expected": "bidireversed"
+        },
+        {
+            "input": "﻿bom",
+            "language": "en",
+            "expected": "bom"
+        },
+        {
+            "input": "soft­hyphen",
+            "language": "en",
+            "expected": "softhyphen"
+        },
+        {
+            "input": "no break",
+            "language": "en",
+            "expected": "no break"
+        },
+        {
+            "input": "ideographic　space",
+            "language": "en",
+            "expected": "ideographic space"
+        },
+        {
+            "input": "line\u2028separator",
+            "language": "en",
+            "expected": "line separator"
+        },
+        {
+            "input": "tab\tseparated",
+            "language": "en",
+            "expected": "tab separated"
+        },
+        {
+            "input": "new\nline",
+            "language": "en",
+            "expected": "new line"
+        },
+        {
+            "input": "carriage\r\nreturn",
+            "language": "en",
+            "expected": "carriage return"
+        },
+        {
+            "input": "vertical\u000btab",
+            "language": "en",
+            "expected": "verticaltab"
+        },
+        {
+            "input": "form\ffeed",
+            "language": "en",
+            "expected": "formfeed"
+        },
+        {
+            "input": "control\u0001char",
+            "language": "en",
+            "expected": "controlchar"
+        },
+        {
+            "input": "nelchar",
+            "language": "en",
+            "expected": "nelchar"
+        },
+        {
+            "input": "“smart quotes”",
+            "language": "en",
+            "expected": "\"smart quotes\""
+        },
+        {
+            "input": "en–dash em—dash",
+            "language": "en",
+            "expected": "en-dash em-dash"
+        },
+        {
+            "input": "ellipsis…",
+            "language": "en",
+            "expected": "ellipsis..."
+        },
+        {
+            "input": "a.b-c_d~e",
+            "language": "en",
+            "expected": "a.b-c_d~e"
+        },
+        {
+            "input": "Hello World",
+            "language": "de",
+            "expected": "Hello World"
+        },
+        {
+            "input": "hello world",
+            "language": "de",
+            "expected": "hello world"
+        },
+        {
+            "input": "  padded  ",
+            "language": "de",
+            "expected": "  padded  "
+        },
+        {
+            "input": "MiXeD CaSe",
+            "language": "de",
+            "expected": "MiXeD CaSe"
+        },
+        {
+            "input": "Title: With, Punctuation!",
+            "language": "de",
+            "expected": "Title: With, Punctuation!"
+        },
+        {
+            "input": "123 456",
+            "language": "de",
+            "expected": "123 456"
+        },
+        {
+            "input": "100% pure",
+            "language": "de",
+            "expected": "100% pure"
+        },
+        {
+            "input": "Price: $5.00",
+            "language": "de",
+            "expected": "Price: $5.00"
+        },
+        {
+            "input": "x/y?z#w",
+            "language": "de",
+            "expected": "x/y?z#w"
+        },
+        {
+            "input": "a_b-c d",
+            "language": "de",
+            "expected": "a_b-c d"
+        },
+        {
+            "input": "--leading and trailing--",
+            "language": "de",
+            "expected": "--leading and trailing--"
+        },
+        {
+            "input": "multiple   spaces",
+            "language": "de",
+            "expected": "multiple   spaces"
+        },
+        {
+            "input": "dots.and.dots",
+            "language": "de",
+            "expected": "dots.and.dots"
+        },
+        {
+            "input": "under_score",
+            "language": "de",
+            "expected": "under_score"
+        },
+        {
+            "input": "tilde~tilde",
+            "language": "de",
+            "expected": "tilde~tilde"
+        },
+        {
+            "input": "a--b__c..d~~e",
+            "language": "de",
+            "expected": "a--b__c..d~~e"
+        },
+        {
+            "input": "-_-",
+            "language": "de",
+            "expected": "-_-"
+        },
+        {
+            "input": " - ",
+            "language": "de",
+            "expected": " - "
+        },
+        {
+            "input": "@home",
+            "language": "de",
+            "expected": "@home"
+        },
+        {
+            "input": "me@example.com",
+            "language": "de",
+            "expected": "me@example.com"
+        },
+        {
+            "input": "Tom & Jerry",
+            "language": "de",
+            "expected": "Tom & Jerry"
+        },
+        {
+            "input": "C++ & C#",
+            "language": "de",
+            "expected": "C++ & C#"
+        },
+        {
+            "input": "rock'n'roll",
+            "language": "de",
+            "expected": "rock'n'roll"
+        },
+        {
+            "input": "\"quoted\"",
+            "language": "de",
+            "expected": "\"quoted\""
+        },
+        {
+            "input": "(parens) [brackets] {braces}",
+            "language": "de",
+            "expected": "(parens) [brackets] {braces}"
+        },
+        {
+            "input": "###",
+            "language": "de",
+            "expected": "###"
+        },
+        {
+            "input": "",
+            "language": "de",
+            "expected": ""
+        },
+        {
+            "input": "   ",
+            "language": "de",
+            "expected": "   "
+        },
+        {
+            "input": "-",
+            "language": "de",
+            "expected": "-"
+        },
+        {
+            "input": "_",
+            "language": "de",
+            "expected": "_"
+        },
+        {
+            "input": "Žltý kôň úpel ďábelské ódy",
+            "language": "de",
+            "expected": "Zlty kon upel dabelske ody"
+        },
+        {
+            "input": "Červená stolička",
+            "language": "de",
+            "expected": "Cervena stolicka"
+        },
+        {
+            "input": "Ľudovít Štúr",
+            "language": "de",
+            "expected": "Ludovit Stur"
+        },
+        {
+            "input": "Dĺžeň a mäkčeň",
+            "language": "de",
+            "expected": "Dlzen a maekcen"
+        },
+        {
+            "input": "Príliš žluťoučký kůň",
+            "language": "de",
+            "expected": "Prilis zlutoucky kun"
+        },
+        {
+            "input": "Łódź Gdańsk Kraków",
+            "language": "de",
+            "expected": "Lodz Gdansk Krakow"
+        },
+        {
+            "input": "Árvíztűrő tükörfúrógép",
+            "language": "de",
+            "expected": "Arvizturo tuekoerfurogep"
+        },
+        {
+            "input": "Grüße aus Köln",
+            "language": "de",
+            "expected": "Gruesse aus Koeln"
+        },
+        {
+            "input": "Straße",
+            "language": "de",
+            "expected": "Strasse"
+        },
+        {
+            "input": "Äpfel Öl Übel äöüß",
+            "language": "de",
+            "expected": "Aepfel Oel Uebel aeoeuess"
+        },
+        {
+            "input": "Ålesund Ørsted Æble",
+            "language": "de",
+            "expected": "Alesund Orsted AEble"
+        },
+        {
+            "input": "Émile Zola",
+            "language": "de",
+            "expected": "Emile Zola"
+        },
+        {
+            "input": "naïve café",
+            "language": "de",
+            "expected": "naive cafe"
+        },
+        {
+            "input": "Crème brûlée",
+            "language": "de",
+            "expected": "Creme brulee"
+        },
+        {
+            "input": "São Paulo",
+            "language": "de",
+            "expected": "Sao Paulo"
+        },
+        {
+            "input": "İstanbul ığdır",
+            "language": "de",
+            "expected": "Istanbul igdir"
+        },
+        {
+            "input": "Đorđe Čačak",
+            "language": "de",
+            "expected": "Dorde Cacak"
+        },
+        {
+            "input": "Țară și șosea",
+            "language": "de",
+            "expected": "Tara si sosea"
+        },
+        {
+            "input": "Ąžuolas ėglė",
+            "language": "de",
+            "expected": "Azuolas egle"
+        },
+        {
+            "input": "Rīga Ķemeri",
+            "language": "de",
+            "expected": "Riga kemeri"
+        },
+        {
+            "input": "Привет мир",
+            "language": "de",
+            "expected": "Privet mir"
+        },
+        {
+            "input": "Съешь же ещё этих мягких булок",
+            "language": "de",
+            "expected": "Siees ze eshhe etix miagkix bulok"
+        },
+        {
+            "input": "Київ Ґанок їжак",
+            "language": "de",
+            "expected": "Kiyiv Ganok yizak"
+        },
+        {
+            "input": "Ελληνικά",
+            "language": "de",
+            "expected": "Ellinika"
+        },
+        {
+            "input": "ΟΔΟΣ οδός",
+            "language": "de",
+            "expected": "ODOS odos"
+        },
+        {
+            "input": "Ψυχή ευχή",
+            "language": "de",
+            "expected": "Psikhi efkhi"
+        },
+        {
+            "input": "Здраво Србијо",
+            "language": "de",
+            "expected": "Zdravo Srbijo"
+        },
+        {
+            "input": "Ђорђе Шћепан",
+            "language": "de",
+            "expected": "Djordje Scepan"
+        },
+        {
+            "input": "北京 Beijing",
+            "language": "de",
+            "expected": " Beijing"
+        },
+        {
+            "input": "日本語のテキスト",
+            "language": "de",
+            "expected": ""
+        },
+        {
+            "input": "東京タワー",
+            "language": "de",
+            "expected": ""
+        },
+        {
+            "input": "カタカナ ひらがな",
+            "language": "de",
+            "expected": " "
+        },
+        {
+            "input": "한국어 텍스트",
+            "language": "de",
+            "expected": " "
+        },
+        {
+            "input": "中文 汉字 漢字",
+            "language": "de",
+            "expected": "  "
+        },
+        {
+            "input": "عربي النص",
+            "language": "de",
+            "expected": "aarby alns"
+        },
+        {
+            "input": "שלום עולם",
+            "language": "de",
+            "expected": " "
+        },
+        {
+            "input": "ภาษาไทย",
+            "language": "de",
+            "expected": ""
+        },
+        {
+            "input": "हिन्दी पाठ",
+            "language": "de",
+            "expected": "HaNaTha PaTha"
+        },
+        {
+            "input": "Tiếng Việt có dấu",
+            "language": "de",
+            "expected": "Tieng Viet co dau"
+        },
+        {
+            "input": "Հայերեն",
+            "language": "de",
+            "expected": "Hayeren"
+        },
+        {
+            "input": "ქართული",
+            "language": "de",
+            "expected": "qartuli"
+        },
+        {
+            "input": "😀 smile ❤",
+            "language": "de",
+            "expected": " smile "
+        },
+        {
+            "input": "👍",
+            "language": "de",
+            "expected": ""
+        },
+        {
+            "input": "👍🏽 thumbs",
+            "language": "de",
+            "expected": " thumbs"
+        },
+        {
+            "input": "🇸🇰 flag",
+            "language": "de",
+            "expected": " flag"
+        },
+        {
+            "input": "😀👍🏽🇸🇰",
+            "language": "de",
+            "expected": ""
+        },
+        {
+            "input": "€ £ ¥ © ® ™",
+            "language": "de",
+            "expected": "EUR PS YEN   "
+        },
+        {
+            "input": "½ pint ¾ ²³",
+            "language": "de",
+            "expected": " pint  23"
+        },
+        {
+            "input": "x²³½",
+            "language": "de",
+            "expected": "x23"
+        },
+        {
+            "input": "ﬁnancial ﬂow",
+            "language": "de",
+            "expected": "financial flow"
+        },
+        {
+            "input": "① ② ③",
+            "language": "de",
+            "expected": "  "
+        },
+        {
+            "input": "Ｆｕｌｌｗｉｄｔｈ",
+            "language": "de",
+            "expected": ""
+        },
+        {
+            "input": "㍻ ㌀",
+            "language": "de",
+            "expected": " "
+        },
+        {
+            "input": "Ⅻ roman",
+            "language": "de",
+            "expected": " roman"
+        },
+        {
+            "input": "١٢٣ digits",
+            "language": "de",
+            "expected": "123 digits"
+        },
+        {
+            "input": "ǅ ǈ ǋ",
+            "language": "de",
+            "expected": " Lj Nj"
+        },
+        {
+            "input": "ß ẞ ĳ Ĳ",
+            "language": "de",
+            "expected": "ss SS ij IJ"
+        },
+        {
+            "input": "école",
+            "language": "de",
+            "expected": "ecole"
+        },
+        {
+            "input": "J̈ohn",
+            "language": "de",
+            "expected": "John"
+        },
+        {
+            "input": "zero​width",
+            "language": "de",
+            "expected": "zero width"
+        },
+        {
+            "input": "bidi‮reversed",
+            "language": "de",
+            "expected": "bidireversed"
+        },
+        {
+            "input": "﻿bom",
+            "language": "de",
+            "expected": "bom"
+        },
+        {
+            "input": "soft­hyphen",
+            "language": "de",
+            "expected": "softhyphen"
+        },
+        {
+            "input": "no break",
+            "language": "de",
+            "expected": "no break"
+        },
+        {
+            "input": "ideographic　space",
+            "language": "de",
+            "expected": "ideographic space"
+        },
+        {
+            "input": "line\u2028separator",
+            "language": "de",
+            "expected": "line separator"
+        },
+        {
+            "input": "tab\tseparated",
+            "language": "de",
+            "expected": "tab separated"
+        },
+        {
+            "input": "new\nline",
+            "language": "de",
+            "expected": "new line"
+        },
+        {
+            "input": "carriage\r\nreturn",
+            "language": "de",
+            "expected": "carriage return"
+        },
+        {
+            "input": "vertical\u000btab",
+            "language": "de",
+            "expected": "verticaltab"
+        },
+        {
+            "input": "form\ffeed",
+            "language": "de",
+            "expected": "formfeed"
+        },
+        {
+            "input": "control\u0001char",
+            "language": "de",
+            "expected": "controlchar"
+        },
+        {
+            "input": "nelchar",
+            "language": "de",
+            "expected": "nelchar"
+        },
+        {
+            "input": "“smart quotes”",
+            "language": "de",
+            "expected": "\"smart quotes\""
+        },
+        {
+            "input": "en–dash em—dash",
+            "language": "de",
+            "expected": "en-dash em-dash"
+        },
+        {
+            "input": "ellipsis…",
+            "language": "de",
+            "expected": "ellipsis..."
+        },
+        {
+            "input": "a.b-c_d~e",
+            "language": "de",
+            "expected": "a.b-c_d~e"
+        },
+        {
+            "input": "Hello World",
+            "language": "zh",
+            "expected": "Hello World"
+        },
+        {
+            "input": "hello world",
+            "language": "zh",
+            "expected": "hello world"
+        },
+        {
+            "input": "  padded  ",
+            "language": "zh",
+            "expected": "  padded  "
+        },
+        {
+            "input": "MiXeD CaSe",
+            "language": "zh",
+            "expected": "MiXeD CaSe"
+        },
+        {
+            "input": "Title: With, Punctuation!",
+            "language": "zh",
+            "expected": "Title: With, Punctuation!"
+        },
+        {
+            "input": "123 456",
+            "language": "zh",
+            "expected": "123 456"
+        },
+        {
+            "input": "100% pure",
+            "language": "zh",
+            "expected": "100% pure"
+        },
+        {
+            "input": "Price: $5.00",
+            "language": "zh",
+            "expected": "Price: $5.00"
+        },
+        {
+            "input": "x/y?z#w",
+            "language": "zh",
+            "expected": "x/y?z#w"
+        },
+        {
+            "input": "a_b-c d",
+            "language": "zh",
+            "expected": "a_b-c d"
+        },
+        {
+            "input": "--leading and trailing--",
+            "language": "zh",
+            "expected": "--leading and trailing--"
+        },
+        {
+            "input": "multiple   spaces",
+            "language": "zh",
+            "expected": "multiple   spaces"
+        },
+        {
+            "input": "dots.and.dots",
+            "language": "zh",
+            "expected": "dots.and.dots"
+        },
+        {
+            "input": "under_score",
+            "language": "zh",
+            "expected": "under_score"
+        },
+        {
+            "input": "tilde~tilde",
+            "language": "zh",
+            "expected": "tilde~tilde"
+        },
+        {
+            "input": "a--b__c..d~~e",
+            "language": "zh",
+            "expected": "a--b__c..d~~e"
+        },
+        {
+            "input": "-_-",
+            "language": "zh",
+            "expected": "-_-"
+        },
+        {
+            "input": " - ",
+            "language": "zh",
+            "expected": " - "
+        },
+        {
+            "input": "@home",
+            "language": "zh",
+            "expected": "@home"
+        },
+        {
+            "input": "me@example.com",
+            "language": "zh",
+            "expected": "me@example.com"
+        },
+        {
+            "input": "Tom & Jerry",
+            "language": "zh",
+            "expected": "Tom & Jerry"
+        },
+        {
+            "input": "C++ & C#",
+            "language": "zh",
+            "expected": "C++ & C#"
+        },
+        {
+            "input": "rock'n'roll",
+            "language": "zh",
+            "expected": "rock'n'roll"
+        },
+        {
+            "input": "\"quoted\"",
+            "language": "zh",
+            "expected": "\"quoted\""
+        },
+        {
+            "input": "(parens) [brackets] {braces}",
+            "language": "zh",
+            "expected": "(parens) [brackets] {braces}"
+        },
+        {
+            "input": "###",
+            "language": "zh",
+            "expected": "###"
+        },
+        {
+            "input": "",
+            "language": "zh",
+            "expected": ""
+        },
+        {
+            "input": "   ",
+            "language": "zh",
+            "expected": "   "
+        },
+        {
+            "input": "-",
+            "language": "zh",
+            "expected": "-"
+        },
+        {
+            "input": "_",
+            "language": "zh",
+            "expected": "_"
+        },
+        {
+            "input": "Žltý kôň úpel ďábelské ódy",
+            "language": "zh",
+            "expected": "Zlty kon upel dabelske ody"
+        },
+        {
+            "input": "Červená stolička",
+            "language": "zh",
+            "expected": "Cervena stolicka"
+        },
+        {
+            "input": "Ľudovít Štúr",
+            "language": "zh",
+            "expected": "Ludovit Stur"
+        },
+        {
+            "input": "Dĺžeň a mäkčeň",
+            "language": "zh",
+            "expected": "Dlzen a makcen"
+        },
+        {
+            "input": "Príliš žluťoučký kůň",
+            "language": "zh",
+            "expected": "Prilis zlutoucky kun"
+        },
+        {
+            "input": "Łódź Gdańsk Kraków",
+            "language": "zh",
+            "expected": "Lodz Gdansk Krakow"
+        },
+        {
+            "input": "Árvíztűrő tükörfúrógép",
+            "language": "zh",
+            "expected": "Arvizturo tukorfurogep"
+        },
+        {
+            "input": "Grüße aus Köln",
+            "language": "zh",
+            "expected": "Grusse aus Koln"
+        },
+        {
+            "input": "Straße",
+            "language": "zh",
+            "expected": "Strasse"
+        },
+        {
+            "input": "Äpfel Öl Übel äöüß",
+            "language": "zh",
+            "expected": "Apfel Ol Ubel aouss"
+        },
+        {
+            "input": "Ålesund Ørsted Æble",
+            "language": "zh",
+            "expected": "Alesund Orsted AEble"
+        },
+        {
+            "input": "Émile Zola",
+            "language": "zh",
+            "expected": "Emile Zola"
+        },
+        {
+            "input": "naïve café",
+            "language": "zh",
+            "expected": "naive cafe"
+        },
+        {
+            "input": "Crème brûlée",
+            "language": "zh",
+            "expected": "Creme brulee"
+        },
+        {
+            "input": "São Paulo",
+            "language": "zh",
+            "expected": "Sao Paulo"
+        },
+        {
+            "input": "İstanbul ığdır",
+            "language": "zh",
+            "expected": "Istanbul igdir"
+        },
+        {
+            "input": "Đorđe Čačak",
+            "language": "zh",
+            "expected": "Dorde Cacak"
+        },
+        {
+            "input": "Țară și șosea",
+            "language": "zh",
+            "expected": "Tara si sosea"
+        },
+        {
+            "input": "Ąžuolas ėglė",
+            "language": "zh",
+            "expected": "Azuolas egle"
+        },
+        {
+            "input": "Rīga Ķemeri",
+            "language": "zh",
+            "expected": "Riga kemeri"
+        },
+        {
+            "input": "Привет мир",
+            "language": "zh",
+            "expected": "Privet mir"
+        },
+        {
+            "input": "Съешь же ещё этих мягких булок",
+            "language": "zh",
+            "expected": "Siees ze eshhe etix miagkix bulok"
+        },
+        {
+            "input": "Київ Ґанок їжак",
+            "language": "zh",
+            "expected": "Kiyiv Ganok yizak"
+        },
+        {
+            "input": "Ελληνικά",
+            "language": "zh",
+            "expected": "Ellinika"
+        },
+        {
+            "input": "ΟΔΟΣ οδός",
+            "language": "zh",
+            "expected": "ODOS odos"
+        },
+        {
+            "input": "Ψυχή ευχή",
+            "language": "zh",
+            "expected": "Psikhi efkhi"
+        },
+        {
+            "input": "Здраво Србијо",
+            "language": "zh",
+            "expected": "Zdravo Srbijo"
+        },
+        {
+            "input": "Ђорђе Шћепан",
+            "language": "zh",
+            "expected": "Djordje Scepan"
+        },
+        {
+            "input": "北京 Beijing",
+            "language": "zh",
+            "expected": "Bei Jing  Beijing"
+        },
+        {
+            "input": "日本語のテキスト",
+            "language": "zh",
+            "expected": "Ri Ben Yu notekisuto"
+        },
+        {
+            "input": "東京タワー",
+            "language": "zh",
+            "expected": "Dong Jing tawa"
+        },
+        {
+            "input": "カタカナ ひらがな",
+            "language": "zh",
+            "expected": "katakana hiragana"
+        },
+        {
+            "input": "한국어 텍스트",
+            "language": "zh",
+            "expected": "hangugeo tegseuteu"
+        },
+        {
+            "input": "中文 汉字 漢字",
+            "language": "zh",
+            "expected": "Zhong Wen  Yi Zi  Han Zi "
+        },
+        {
+            "input": "عربي النص",
+            "language": "zh",
+            "expected": "aarby alns"
+        },
+        {
+            "input": "שלום עולם",
+            "language": "zh",
+            "expected": "SHlvm `vlm"
+        },
+        {
+            "input": "ภาษาไทย",
+            "language": "zh",
+            "expected": "phaasaaaithy"
+        },
+        {
+            "input": "हिन्दी पाठ",
+            "language": "zh",
+            "expected": "HaiNaThaii PaaaTha"
+        },
+        {
+            "input": "Tiếng Việt có dấu",
+            "language": "zh",
+            "expected": "Tieng Viet co dau"
+        },
+        {
+            "input": "Հայերեն",
+            "language": "zh",
+            "expected": "Hayeren"
+        },
+        {
+            "input": "ქართული",
+            "language": "zh",
+            "expected": "qartuli"
+        },
+        {
+            "input": "😀 smile ❤",
+            "language": "zh",
+            "expected": " smile "
+        },
+        {
+            "input": "👍",
+            "language": "zh",
+            "expected": ""
+        },
+        {
+            "input": "👍🏽 thumbs",
+            "language": "zh",
+            "expected": " thumbs"
+        },
+        {
+            "input": "🇸🇰 flag",
+            "language": "zh",
+            "expected": "SK flag"
+        },
+        {
+            "input": "😀👍🏽🇸🇰",
+            "language": "zh",
+            "expected": "SK"
+        },
+        {
+            "input": "€ £ ¥ © ® ™",
+            "language": "zh",
+            "expected": "EUR PS YEN (c) (r) (tm)"
+        },
+        {
+            "input": "½ pint ¾ ²³",
+            "language": "zh",
+            "expected": "1/2 pint 3/4 23"
+        },
+        {
+            "input": "x²³½",
+            "language": "zh",
+            "expected": "x231/2"
+        },
+        {
+            "input": "ﬁnancial ﬂow",
+            "language": "zh",
+            "expected": "financial flow"
+        },
+        {
+            "input": "① ② ③",
+            "language": "zh",
+            "expected": "1 2 3"
+        },
+        {
+            "input": "Ｆｕｌｌｗｉｄｔｈ",
+            "language": "zh",
+            "expected": "Fullwidth"
+        },
+        {
+            "input": "㍻ ㌀",
+            "language": "zh",
+            "expected": "Heisei apartment"
+        },
+        {
+            "input": "Ⅻ roman",
+            "language": "zh",
+            "expected": "XII roman"
+        },
+        {
+            "input": "١٢٣ digits",
+            "language": "zh",
+            "expected": "123 digits"
+        },
+        {
+            "input": "ǅ ǈ ǋ",
+            "language": "zh",
+            "expected": "Dz Lj Nj"
+        },
+        {
+            "input": "ß ẞ ĳ Ĳ",
+            "language": "zh",
+            "expected": "ss SS ij IJ"
+        },
+        {
+            "input": "école",
+            "language": "zh",
+            "expected": "ecole"
+        },
+        {
+            "input": "J̈ohn",
+            "language": "zh",
+            "expected": "John"
+        },
+        {
+            "input": "zero​width",
+            "language": "zh",
+            "expected": "zero width"
+        },
+        {
+            "input": "bidi‮reversed",
+            "language": "zh",
+            "expected": "bidireversed"
+        },
+        {
+            "input": "﻿bom",
+            "language": "zh",
+            "expected": "bom"
+        },
+        {
+            "input": "soft­hyphen",
+            "language": "zh",
+            "expected": "softhyphen"
+        },
+        {
+            "input": "no break",
+            "language": "zh",
+            "expected": "no break"
+        },
+        {
+            "input": "ideographic　space",
+            "language": "zh",
+            "expected": "ideographic space"
+        },
+        {
+            "input": "line\u2028separator",
+            "language": "zh",
+            "expected": "line separator"
+        },
+        {
+            "input": "tab\tseparated",
+            "language": "zh",
+            "expected": "tab separated"
+        },
+        {
+            "input": "new\nline",
+            "language": "zh",
+            "expected": "new line"
+        },
+        {
+            "input": "carriage\r\nreturn",
+            "language": "zh",
+            "expected": "carriage return"
+        },
+        {
+            "input": "vertical\u000btab",
+            "language": "zh",
+            "expected": "verticaltab"
+        },
+        {
+            "input": "form\ffeed",
+            "language": "zh",
+            "expected": "formfeed"
+        },
+        {
+            "input": "control\u0001char",
+            "language": "zh",
+            "expected": "controlchar"
+        },
+        {
+            "input": "nelchar",
+            "language": "zh",
+            "expected": "nel...char"
+        },
+        {
+            "input": "“smart quotes”",
+            "language": "zh",
+            "expected": "\"smart quotes\""
+        },
+        {
+            "input": "en–dash em—dash",
+            "language": "zh",
+            "expected": "en-dash em-dash"
+        },
+        {
+            "input": "ellipsis…",
+            "language": "zh",
+            "expected": "ellipsis..."
+        },
+        {
+            "input": "a.b-c_d~e",
+            "language": "zh",
+            "expected": "a.b-c_d~e"
+        },
+        {
+            "input": "Hello World",
+            "language": "pt_BR",
+            "expected": "Hello World"
+        },
+        {
+            "input": "hello world",
+            "language": "pt_BR",
+            "expected": "hello world"
+        },
+        {
+            "input": "  padded  ",
+            "language": "pt_BR",
+            "expected": "  padded  "
+        },
+        {
+            "input": "MiXeD CaSe",
+            "language": "pt_BR",
+            "expected": "MiXeD CaSe"
+        },
+        {
+            "input": "Title: With, Punctuation!",
+            "language": "pt_BR",
+            "expected": "Title: With, Punctuation!"
+        },
+        {
+            "input": "123 456",
+            "language": "pt_BR",
+            "expected": "123 456"
+        },
+        {
+            "input": "100% pure",
+            "language": "pt_BR",
+            "expected": "100% pure"
+        },
+        {
+            "input": "Price: $5.00",
+            "language": "pt_BR",
+            "expected": "Price: $5.00"
+        },
+        {
+            "input": "x/y?z#w",
+            "language": "pt_BR",
+            "expected": "x/y?z#w"
+        },
+        {
+            "input": "a_b-c d",
+            "language": "pt_BR",
+            "expected": "a_b-c d"
+        },
+        {
+            "input": "--leading and trailing--",
+            "language": "pt_BR",
+            "expected": "--leading and trailing--"
+        },
+        {
+            "input": "multiple   spaces",
+            "language": "pt_BR",
+            "expected": "multiple   spaces"
+        },
+        {
+            "input": "dots.and.dots",
+            "language": "pt_BR",
+            "expected": "dots.and.dots"
+        },
+        {
+            "input": "under_score",
+            "language": "pt_BR",
+            "expected": "under_score"
+        },
+        {
+            "input": "tilde~tilde",
+            "language": "pt_BR",
+            "expected": "tilde~tilde"
+        },
+        {
+            "input": "a--b__c..d~~e",
+            "language": "pt_BR",
+            "expected": "a--b__c..d~~e"
+        },
+        {
+            "input": "-_-",
+            "language": "pt_BR",
+            "expected": "-_-"
+        },
+        {
+            "input": " - ",
+            "language": "pt_BR",
+            "expected": " - "
+        },
+        {
+            "input": "@home",
+            "language": "pt_BR",
+            "expected": "@home"
+        },
+        {
+            "input": "me@example.com",
+            "language": "pt_BR",
+            "expected": "me@example.com"
+        },
+        {
+            "input": "Tom & Jerry",
+            "language": "pt_BR",
+            "expected": "Tom & Jerry"
+        },
+        {
+            "input": "C++ & C#",
+            "language": "pt_BR",
+            "expected": "C++ & C#"
+        },
+        {
+            "input": "rock'n'roll",
+            "language": "pt_BR",
+            "expected": "rock'n'roll"
+        },
+        {
+            "input": "\"quoted\"",
+            "language": "pt_BR",
+            "expected": "\"quoted\""
+        },
+        {
+            "input": "(parens) [brackets] {braces}",
+            "language": "pt_BR",
+            "expected": "(parens) [brackets] {braces}"
+        },
+        {
+            "input": "###",
+            "language": "pt_BR",
+            "expected": "###"
+        },
+        {
+            "input": "",
+            "language": "pt_BR",
+            "expected": ""
+        },
+        {
+            "input": "   ",
+            "language": "pt_BR",
+            "expected": "   "
+        },
+        {
+            "input": "-",
+            "language": "pt_BR",
+            "expected": "-"
+        },
+        {
+            "input": "_",
+            "language": "pt_BR",
+            "expected": "_"
+        },
+        {
+            "input": "Žltý kôň úpel ďábelské ódy",
+            "language": "pt_BR",
+            "expected": "Zlty kon upel dabelske ody"
+        },
+        {
+            "input": "Červená stolička",
+            "language": "pt_BR",
+            "expected": "Cervena stolicka"
+        },
+        {
+            "input": "Ľudovít Štúr",
+            "language": "pt_BR",
+            "expected": "Ludovit Stur"
+        },
+        {
+            "input": "Dĺžeň a mäkčeň",
+            "language": "pt_BR",
+            "expected": "Dlzen a makcen"
+        },
+        {
+            "input": "Príliš žluťoučký kůň",
+            "language": "pt_BR",
+            "expected": "Prilis zlutoucky kun"
+        },
+        {
+            "input": "Łódź Gdańsk Kraków",
+            "language": "pt_BR",
+            "expected": "Lodz Gdansk Krakow"
+        },
+        {
+            "input": "Árvíztűrő tükörfúrógép",
+            "language": "pt_BR",
+            "expected": "Arvizturo tukorfurogep"
+        },
+        {
+            "input": "Grüße aus Köln",
+            "language": "pt_BR",
+            "expected": "Grusse aus Koln"
+        },
+        {
+            "input": "Straße",
+            "language": "pt_BR",
+            "expected": "Strasse"
+        },
+        {
+            "input": "Äpfel Öl Übel äöüß",
+            "language": "pt_BR",
+            "expected": "Apfel Ol Ubel aouss"
+        },
+        {
+            "input": "Ålesund Ørsted Æble",
+            "language": "pt_BR",
+            "expected": "Alesund Orsted AEble"
+        },
+        {
+            "input": "Émile Zola",
+            "language": "pt_BR",
+            "expected": "Emile Zola"
+        },
+        {
+            "input": "naïve café",
+            "language": "pt_BR",
+            "expected": "naive cafe"
+        },
+        {
+            "input": "Crème brûlée",
+            "language": "pt_BR",
+            "expected": "Creme brulee"
+        },
+        {
+            "input": "São Paulo",
+            "language": "pt_BR",
+            "expected": "Sao Paulo"
+        },
+        {
+            "input": "İstanbul ığdır",
+            "language": "pt_BR",
+            "expected": "Istanbul igdir"
+        },
+        {
+            "input": "Đorđe Čačak",
+            "language": "pt_BR",
+            "expected": "Dorde Cacak"
+        },
+        {
+            "input": "Țară și șosea",
+            "language": "pt_BR",
+            "expected": "Tara si sosea"
+        },
+        {
+            "input": "Ąžuolas ėglė",
+            "language": "pt_BR",
+            "expected": "Azuolas egle"
+        },
+        {
+            "input": "Rīga Ķemeri",
+            "language": "pt_BR",
+            "expected": "Riga kemeri"
+        },
+        {
+            "input": "Привет мир",
+            "language": "pt_BR",
+            "expected": "Privet mir"
+        },
+        {
+            "input": "Съешь же ещё этих мягких булок",
+            "language": "pt_BR",
+            "expected": "Siees ze eshhe etix miagkix bulok"
+        },
+        {
+            "input": "Київ Ґанок їжак",
+            "language": "pt_BR",
+            "expected": "Kiyiv Ganok yizak"
+        },
+        {
+            "input": "Ελληνικά",
+            "language": "pt_BR",
+            "expected": "Ellinika"
+        },
+        {
+            "input": "ΟΔΟΣ οδός",
+            "language": "pt_BR",
+            "expected": "ODOS odos"
+        },
+        {
+            "input": "Ψυχή ευχή",
+            "language": "pt_BR",
+            "expected": "Psikhi efkhi"
+        },
+        {
+            "input": "Здраво Србијо",
+            "language": "pt_BR",
+            "expected": "Zdravo Srbijo"
+        },
+        {
+            "input": "Ђорђе Шћепан",
+            "language": "pt_BR",
+            "expected": "Djordje Scepan"
+        },
+        {
+            "input": "北京 Beijing",
+            "language": "pt_BR",
+            "expected": "Bei Jing  Beijing"
+        },
+        {
+            "input": "日本語のテキスト",
+            "language": "pt_BR",
+            "expected": "Ri Ben Yu notekisuto"
+        },
+        {
+            "input": "東京タワー",
+            "language": "pt_BR",
+            "expected": "Dong Jing tawa"
+        },
+        {
+            "input": "カタカナ ひらがな",
+            "language": "pt_BR",
+            "expected": "katakana hiragana"
+        },
+        {
+            "input": "한국어 텍스트",
+            "language": "pt_BR",
+            "expected": "hangugeo tegseuteu"
+        },
+        {
+            "input": "中文 汉字 漢字",
+            "language": "pt_BR",
+            "expected": "Zhong Wen  Yi Zi  Han Zi "
+        },
+        {
+            "input": "عربي النص",
+            "language": "pt_BR",
+            "expected": "aarby alns"
+        },
+        {
+            "input": "שלום עולם",
+            "language": "pt_BR",
+            "expected": "SHlvm `vlm"
+        },
+        {
+            "input": "ภาษาไทย",
+            "language": "pt_BR",
+            "expected": "phaasaaaithy"
+        },
+        {
+            "input": "हिन्दी पाठ",
+            "language": "pt_BR",
+            "expected": "HaiNaThaii PaaaTha"
+        },
+        {
+            "input": "Tiếng Việt có dấu",
+            "language": "pt_BR",
+            "expected": "Tieng Viet co dau"
+        },
+        {
+            "input": "Հայերեն",
+            "language": "pt_BR",
+            "expected": "Hayeren"
+        },
+        {
+            "input": "ქართული",
+            "language": "pt_BR",
+            "expected": "qartuli"
+        },
+        {
+            "input": "😀 smile ❤",
+            "language": "pt_BR",
+            "expected": " smile "
+        },
+        {
+            "input": "👍",
+            "language": "pt_BR",
+            "expected": ""
+        },
+        {
+            "input": "👍🏽 thumbs",
+            "language": "pt_BR",
+            "expected": " thumbs"
+        },
+        {
+            "input": "🇸🇰 flag",
+            "language": "pt_BR",
+            "expected": "SK flag"
+        },
+        {
+            "input": "😀👍🏽🇸🇰",
+            "language": "pt_BR",
+            "expected": "SK"
+        },
+        {
+            "input": "€ £ ¥ © ® ™",
+            "language": "pt_BR",
+            "expected": "EUR PS YEN (c) (r) (tm)"
+        },
+        {
+            "input": "½ pint ¾ ²³",
+            "language": "pt_BR",
+            "expected": "1/2 pint 3/4 23"
+        },
+        {
+            "input": "x²³½",
+            "language": "pt_BR",
+            "expected": "x231/2"
+        },
+        {
+            "input": "ﬁnancial ﬂow",
+            "language": "pt_BR",
+            "expected": "financial flow"
+        },
+        {
+            "input": "① ② ③",
+            "language": "pt_BR",
+            "expected": "1 2 3"
+        },
+        {
+            "input": "Ｆｕｌｌｗｉｄｔｈ",
+            "language": "pt_BR",
+            "expected": "Fullwidth"
+        },
+        {
+            "input": "㍻ ㌀",
+            "language": "pt_BR",
+            "expected": "Heisei apartment"
+        },
+        {
+            "input": "Ⅻ roman",
+            "language": "pt_BR",
+            "expected": "XII roman"
+        },
+        {
+            "input": "١٢٣ digits",
+            "language": "pt_BR",
+            "expected": "123 digits"
+        },
+        {
+            "input": "ǅ ǈ ǋ",
+            "language": "pt_BR",
+            "expected": "Dz Lj Nj"
+        },
+        {
+            "input": "ß ẞ ĳ Ĳ",
+            "language": "pt_BR",
+            "expected": "ss SS ij IJ"
+        },
+        {
+            "input": "école",
+            "language": "pt_BR",
+            "expected": "ecole"
+        },
+        {
+            "input": "J̈ohn",
+            "language": "pt_BR",
+            "expected": "John"
+        },
+        {
+            "input": "zero​width",
+            "language": "pt_BR",
+            "expected": "zero width"
+        },
+        {
+            "input": "bidi‮reversed",
+            "language": "pt_BR",
+            "expected": "bidireversed"
+        },
+        {
+            "input": "﻿bom",
+            "language": "pt_BR",
+            "expected": "bom"
+        },
+        {
+            "input": "soft­hyphen",
+            "language": "pt_BR",
+            "expected": "softhyphen"
+        },
+        {
+            "input": "no break",
+            "language": "pt_BR",
+            "expected": "no break"
+        },
+        {
+            "input": "ideographic　space",
+            "language": "pt_BR",
+            "expected": "ideographic space"
+        },
+        {
+            "input": "line\u2028separator",
+            "language": "pt_BR",
+            "expected": "line separator"
+        },
+        {
+            "input": "tab\tseparated",
+            "language": "pt_BR",
+            "expected": "tab separated"
+        },
+        {
+            "input": "new\nline",
+            "language": "pt_BR",
+            "expected": "new line"
+        },
+        {
+            "input": "carriage\r\nreturn",
+            "language": "pt_BR",
+            "expected": "carriage return"
+        },
+        {
+            "input": "vertical\u000btab",
+            "language": "pt_BR",
+            "expected": "verticaltab"
+        },
+        {
+            "input": "form\ffeed",
+            "language": "pt_BR",
+            "expected": "formfeed"
+        },
+        {
+            "input": "control\u0001char",
+            "language": "pt_BR",
+            "expected": "controlchar"
+        },
+        {
+            "input": "nelchar",
+            "language": "pt_BR",
+            "expected": "nel...char"
+        },
+        {
+            "input": "“smart quotes”",
+            "language": "pt_BR",
+            "expected": "\"smart quotes\""
+        },
+        {
+            "input": "en–dash em—dash",
+            "language": "pt_BR",
+            "expected": "en-dash em-dash"
+        },
+        {
+            "input": "ellipsis…",
+            "language": "pt_BR",
+            "expected": "ellipsis..."
+        },
+        {
+            "input": "a.b-c_d~e",
+            "language": "pt_BR",
+            "expected": "a.b-c_d~e"
+        },
+        {
+            "input": "Hello World",
+            "language": "",
+            "expected": "Hello World"
+        },
+        {
+            "input": "hello world",
+            "language": "",
+            "expected": "hello world"
+        },
+        {
+            "input": "  padded  ",
+            "language": "",
+            "expected": "  padded  "
+        },
+        {
+            "input": "MiXeD CaSe",
+            "language": "",
+            "expected": "MiXeD CaSe"
+        },
+        {
+            "input": "Title: With, Punctuation!",
+            "language": "",
+            "expected": "Title: With, Punctuation!"
+        },
+        {
+            "input": "123 456",
+            "language": "",
+            "expected": "123 456"
+        },
+        {
+            "input": "100% pure",
+            "language": "",
+            "expected": "100% pure"
+        },
+        {
+            "input": "Price: $5.00",
+            "language": "",
+            "expected": "Price: $5.00"
+        },
+        {
+            "input": "x/y?z#w",
+            "language": "",
+            "expected": "x/y?z#w"
+        },
+        {
+            "input": "a_b-c d",
+            "language": "",
+            "expected": "a_b-c d"
+        },
+        {
+            "input": "--leading and trailing--",
+            "language": "",
+            "expected": "--leading and trailing--"
+        },
+        {
+            "input": "multiple   spaces",
+            "language": "",
+            "expected": "multiple   spaces"
+        },
+        {
+            "input": "dots.and.dots",
+            "language": "",
+            "expected": "dots.and.dots"
+        },
+        {
+            "input": "under_score",
+            "language": "",
+            "expected": "under_score"
+        },
+        {
+            "input": "tilde~tilde",
+            "language": "",
+            "expected": "tilde~tilde"
+        },
+        {
+            "input": "a--b__c..d~~e",
+            "language": "",
+            "expected": "a--b__c..d~~e"
+        },
+        {
+            "input": "-_-",
+            "language": "",
+            "expected": "-_-"
+        },
+        {
+            "input": " - ",
+            "language": "",
+            "expected": " - "
+        },
+        {
+            "input": "@home",
+            "language": "",
+            "expected": "@home"
+        },
+        {
+            "input": "me@example.com",
+            "language": "",
+            "expected": "me@example.com"
+        },
+        {
+            "input": "Tom & Jerry",
+            "language": "",
+            "expected": "Tom & Jerry"
+        },
+        {
+            "input": "C++ & C#",
+            "language": "",
+            "expected": "C++ & C#"
+        },
+        {
+            "input": "rock'n'roll",
+            "language": "",
+            "expected": "rock'n'roll"
+        },
+        {
+            "input": "\"quoted\"",
+            "language": "",
+            "expected": "\"quoted\""
+        },
+        {
+            "input": "(parens) [brackets] {braces}",
+            "language": "",
+            "expected": "(parens) [brackets] {braces}"
+        },
+        {
+            "input": "###",
+            "language": "",
+            "expected": "###"
+        },
+        {
+            "input": "",
+            "language": "",
+            "expected": ""
+        },
+        {
+            "input": "   ",
+            "language": "",
+            "expected": "   "
+        },
+        {
+            "input": "-",
+            "language": "",
+            "expected": "-"
+        },
+        {
+            "input": "_",
+            "language": "",
+            "expected": "_"
+        },
+        {
+            "input": "Žltý kôň úpel ďábelské ódy",
+            "language": "",
+            "expected": "Zlty kon upel dabelske ody"
+        },
+        {
+            "input": "Červená stolička",
+            "language": "",
+            "expected": "Cervena stolicka"
+        },
+        {
+            "input": "Ľudovít Štúr",
+            "language": "",
+            "expected": "Ludovit Stur"
+        },
+        {
+            "input": "Dĺžeň a mäkčeň",
+            "language": "",
+            "expected": "Dlzen a makcen"
+        },
+        {
+            "input": "Príliš žluťoučký kůň",
+            "language": "",
+            "expected": "Prilis zlutoucky kun"
+        },
+        {
+            "input": "Łódź Gdańsk Kraków",
+            "language": "",
+            "expected": "Lodz Gdansk Krakow"
+        },
+        {
+            "input": "Árvíztűrő tükörfúrógép",
+            "language": "",
+            "expected": "Arvizturo tukorfurogep"
+        },
+        {
+            "input": "Grüße aus Köln",
+            "language": "",
+            "expected": "Grusse aus Koln"
+        },
+        {
+            "input": "Straße",
+            "language": "",
+            "expected": "Strasse"
+        },
+        {
+            "input": "Äpfel Öl Übel äöüß",
+            "language": "",
+            "expected": "Apfel Ol Ubel aouss"
+        },
+        {
+            "input": "Ålesund Ørsted Æble",
+            "language": "",
+            "expected": "Alesund Orsted AEble"
+        },
+        {
+            "input": "Émile Zola",
+            "language": "",
+            "expected": "Emile Zola"
+        },
+        {
+            "input": "naïve café",
+            "language": "",
+            "expected": "naive cafe"
+        },
+        {
+            "input": "Crème brûlée",
+            "language": "",
+            "expected": "Creme brulee"
+        },
+        {
+            "input": "São Paulo",
+            "language": "",
+            "expected": "Sao Paulo"
+        },
+        {
+            "input": "İstanbul ığdır",
+            "language": "",
+            "expected": "Istanbul igdir"
+        },
+        {
+            "input": "Đorđe Čačak",
+            "language": "",
+            "expected": "Dorde Cacak"
+        },
+        {
+            "input": "Țară și șosea",
+            "language": "",
+            "expected": "Tara si sosea"
+        },
+        {
+            "input": "Ąžuolas ėglė",
+            "language": "",
+            "expected": "Azuolas egle"
+        },
+        {
+            "input": "Rīga Ķemeri",
+            "language": "",
+            "expected": "Riga kemeri"
+        },
+        {
+            "input": "Привет мир",
+            "language": "",
+            "expected": "Privet mir"
+        },
+        {
+            "input": "Съешь же ещё этих мягких булок",
+            "language": "",
+            "expected": "Siees ze eshhe etix miagkix bulok"
+        },
+        {
+            "input": "Київ Ґанок їжак",
+            "language": "",
+            "expected": "Kiyiv Ganok yizak"
+        },
+        {
+            "input": "Ελληνικά",
+            "language": "",
+            "expected": "Ellinika"
+        },
+        {
+            "input": "ΟΔΟΣ οδός",
+            "language": "",
+            "expected": "ODOS odos"
+        },
+        {
+            "input": "Ψυχή ευχή",
+            "language": "",
+            "expected": "Psikhi efkhi"
+        },
+        {
+            "input": "Здраво Србијо",
+            "language": "",
+            "expected": "Zdravo Srbijo"
+        },
+        {
+            "input": "Ђорђе Шћепан",
+            "language": "",
+            "expected": "Djordje Scepan"
+        },
+        {
+            "input": "北京 Beijing",
+            "language": "",
+            "expected": "Bei Jing  Beijing"
+        },
+        {
+            "input": "日本語のテキスト",
+            "language": "",
+            "expected": "Ri Ben Yu notekisuto"
+        },
+        {
+            "input": "東京タワー",
+            "language": "",
+            "expected": "Dong Jing tawa"
+        },
+        {
+            "input": "カタカナ ひらがな",
+            "language": "",
+            "expected": "katakana hiragana"
+        },
+        {
+            "input": "한국어 텍스트",
+            "language": "",
+            "expected": "hangugeo tegseuteu"
+        },
+        {
+            "input": "中文 汉字 漢字",
+            "language": "",
+            "expected": "Zhong Wen  Yi Zi  Han Zi "
+        },
+        {
+            "input": "عربي النص",
+            "language": "",
+            "expected": "aarby alns"
+        },
+        {
+            "input": "שלום עולם",
+            "language": "",
+            "expected": "SHlvm `vlm"
+        },
+        {
+            "input": "ภาษาไทย",
+            "language": "",
+            "expected": "phaasaaaithy"
+        },
+        {
+            "input": "हिन्दी पाठ",
+            "language": "",
+            "expected": "HaiNaThaii PaaaTha"
+        },
+        {
+            "input": "Tiếng Việt có dấu",
+            "language": "",
+            "expected": "Tieng Viet co dau"
+        },
+        {
+            "input": "Հայերեն",
+            "language": "",
+            "expected": "Hayeren"
+        },
+        {
+            "input": "ქართული",
+            "language": "",
+            "expected": "qartuli"
+        },
+        {
+            "input": "😀 smile ❤",
+            "language": "",
+            "expected": " smile "
+        },
+        {
+            "input": "👍",
+            "language": "",
+            "expected": ""
+        },
+        {
+            "input": "👍🏽 thumbs",
+            "language": "",
+            "expected": " thumbs"
+        },
+        {
+            "input": "🇸🇰 flag",
+            "language": "",
+            "expected": "SK flag"
+        },
+        {
+            "input": "😀👍🏽🇸🇰",
+            "language": "",
+            "expected": "SK"
+        },
+        {
+            "input": "€ £ ¥ © ® ™",
+            "language": "",
+            "expected": "EUR PS YEN (c) (r) (tm)"
+        },
+        {
+            "input": "½ pint ¾ ²³",
+            "language": "",
+            "expected": "1/2 pint 3/4 23"
+        },
+        {
+            "input": "x²³½",
+            "language": "",
+            "expected": "x231/2"
+        },
+        {
+            "input": "ﬁnancial ﬂow",
+            "language": "",
+            "expected": "financial flow"
+        },
+        {
+            "input": "① ② ③",
+            "language": "",
+            "expected": "1 2 3"
+        },
+        {
+            "input": "Ｆｕｌｌｗｉｄｔｈ",
+            "language": "",
+            "expected": "Fullwidth"
+        },
+        {
+            "input": "㍻ ㌀",
+            "language": "",
+            "expected": "Heisei apartment"
+        },
+        {
+            "input": "Ⅻ roman",
+            "language": "",
+            "expected": "XII roman"
+        },
+        {
+            "input": "١٢٣ digits",
+            "language": "",
+            "expected": "123 digits"
+        },
+        {
+            "input": "ǅ ǈ ǋ",
+            "language": "",
+            "expected": "Dz Lj Nj"
+        },
+        {
+            "input": "ß ẞ ĳ Ĳ",
+            "language": "",
+            "expected": "ss SS ij IJ"
+        },
+        {
+            "input": "école",
+            "language": "",
+            "expected": "ecole"
+        },
+        {
+            "input": "J̈ohn",
+            "language": "",
+            "expected": "John"
+        },
+        {
+            "input": "zero​width",
+            "language": "",
+            "expected": "zero width"
+        },
+        {
+            "input": "bidi‮reversed",
+            "language": "",
+            "expected": "bidireversed"
+        },
+        {
+            "input": "﻿bom",
+            "language": "",
+            "expected": "bom"
+        },
+        {
+            "input": "soft­hyphen",
+            "language": "",
+            "expected": "softhyphen"
+        },
+        {
+            "input": "no break",
+            "language": "",
+            "expected": "no break"
+        },
+        {
+            "input": "ideographic　space",
+            "language": "",
+            "expected": "ideographic space"
+        },
+        {
+            "input": "line\u2028separator",
+            "language": "",
+            "expected": "line separator"
+        },
+        {
+            "input": "tab\tseparated",
+            "language": "",
+            "expected": "tab separated"
+        },
+        {
+            "input": "new\nline",
+            "language": "",
+            "expected": "new line"
+        },
+        {
+            "input": "carriage\r\nreturn",
+            "language": "",
+            "expected": "carriage return"
+        },
+        {
+            "input": "vertical\u000btab",
+            "language": "",
+            "expected": "verticaltab"
+        },
+        {
+            "input": "form\ffeed",
+            "language": "",
+            "expected": "formfeed"
+        },
+        {
+            "input": "control\u0001char",
+            "language": "",
+            "expected": "controlchar"
+        },
+        {
+            "input": "nelchar",
+            "language": "",
+            "expected": "nel...char"
+        },
+        {
+            "input": "“smart quotes”",
+            "language": "",
+            "expected": "\"smart quotes\""
+        },
+        {
+            "input": "en–dash em—dash",
+            "language": "",
+            "expected": "en-dash em-dash"
+        },
+        {
+            "input": "ellipsis…",
+            "language": "",
+            "expected": "ellipsis..."
+        },
+        {
+            "input": "a.b-c_d~e",
+            "language": "",
+            "expected": "a.b-c_d~e"
+        }
+    ],
+    "compose": [
+        {
+            "body": "hello-world",
+            "prefix": "",
+            "suffix": "",
+            "collision": null,
+            "separator": "-",
+            "max_length": 255,
+            "expected": "hello-world",
+            "error": null
+        },
+        {
+            "body": "hello-world",
+            "prefix": "news",
+            "suffix": "2026",
+            "collision": "2",
+            "separator": "-",
+            "max_length": 255,
+            "expected": "news-hello-world-2026-2",
+            "error": null
+        },
+        {
+            "body": "a-very-long-body-that-will-not-fit",
+            "prefix": "pre",
+            "suffix": "",
+            "collision": "12",
+            "separator": "-",
+            "max_length": 20,
+            "expected": "pre-a-very-long-12",
+            "error": null
+        },
+        {
+            "body": "abcdefghijklmnopqrstuvwxyz",
+            "prefix": "",
+            "suffix": "",
+            "collision": "x7k2",
+            "separator": "_",
+            "max_length": 12,
+            "expected": "abcdefg_x7k2",
+            "error": null
+        },
+        {
+            "body": "hello",
+            "prefix": "pre",
+            "suffix": "suf",
+            "collision": null,
+            "separator": "-.",
+            "max_length": 12,
+            "expected": "pre-.he-.suf",
+            "error": null
+        },
+        {
+            "body": "hello",
+            "prefix": "prefix",
+            "suffix": "",
+            "collision": "99",
+            "separator": "-",
+            "max_length": 10,
+            "expected": null,
+            "error": "The prefix, suffix and collision suffix of a slug take 10 of its 10 characters (maxLength), leaving no room for the slug itself."
+        },
+        {
+            "body": "hello",
+            "prefix": "prefixx",
+            "suffix": "",
+            "collision": null,
+            "separator": "-",
+            "max_length": 8,
+            "expected": null,
+            "error": "The prefix, suffix and collision suffix of a slug take 8 of its 8 characters (maxLength), leaving no room for the slug itself."
+        },
+        {
+            "body": "žltý-kôň",
+            "prefix": "",
+            "suffix": "",
+            "collision": "3",
+            "separator": "-",
+            "max_length": 8,
+            "expected": "žltý-3",
+            "error": null
+        }
+    ],
+    "truncate": [
+        {
+            "value": "hello-world-foo",
+            "limit": 11,
+            "separator": "-",
+            "expected": "hello-world"
+        },
+        {
+            "value": "hello-world-foo",
+            "limit": 12,
+            "separator": "-",
+            "expected": "hello-world"
+        },
+        {
+            "value": "hello-world-foo",
+            "limit": 5,
+            "separator": "-",
+            "expected": "hello"
+        },
+        {
+            "value": "helloworldfoo-bar",
+            "limit": 10,
+            "separator": "-",
+            "expected": "helloworld"
+        },
+        {
+            "value": "a-b-c-d-e-f",
+            "limit": 4,
+            "separator": "-",
+            "expected": "a-b"
+        },
+        {
+            "value": "žltý-kôň-úpel",
+            "limit": 9,
+            "separator": "-",
+            "expected": "žltý-kôň"
+        },
+        {
+            "value": "one_two_three",
+            "limit": 8,
+            "separator": "_",
+            "expected": "one_two"
+        },
+        {
+            "value": "one.-two.-three",
+            "limit": 9,
+            "separator": ".-",
+            "expected": "one.-two"
+        },
+        {
+            "value": "short",
+            "limit": 10,
+            "separator": "-",
+            "expected": "short"
+        },
+        {
+            "value": "abc",
+            "limit": 0,
+            "separator": "-",
+            "expected": ""
+        },
+        {
+            "value": "-leading-",
+            "limit": 5,
+            "separator": "-",
+            "expected": "lead"
+        },
+        {
+            "value": "ab-cdefghij",
+            "limit": 6,
+            "separator": "-",
+            "expected": "ab-cde"
+        },
+        {
+            "value": "abcd-efghij",
+            "limit": 6,
+            "separator": "-",
+            "expected": "abcd"
+        }
+    ],
+    "safe_segment": [
+        {
+            "value": "hello",
+            "expected": true
+        },
+        {
+            "value": "hello world",
+            "expected": false
+        },
+        {
+            "value": "a/b",
+            "expected": false
+        },
+        {
+            "value": "a?b",
+            "expected": false
+        },
+        {
+            "value": "a#b",
+            "expected": false
+        },
+        {
+            "value": "50%",
+            "expected": false
+        },
+        {
+            "value": ".",
+            "expected": false
+        },
+        {
+            "value": "..",
+            "expected": false
+        },
+        {
+            "value": "...",
+            "expected": true
+        },
+        {
+            "value": "a\tb",
+            "expected": false
+        },
+        {
+            "value": "a​b",
+            "expected": false
+        },
+        {
+            "value": "a‮b",
+            "expected": false
+        },
+        {
+            "value": "žltý",
+            "expected": true
+        },
+        {
+            "value": "a.b",
+            "expected": true
+        },
+        {
+            "value": "",
+            "expected": true
+        },
+        {
+            "value": "ab",
+            "expected": false
+        },
+        {
+            "value": "a b",
+            "expected": false
+        }
+    ],
+    "normalized": [
+        {
+            "value": "hello-world",
+            "separator": "-",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": true,
+            "expected": true
+        },
+        {
+            "value": "Hello-World",
+            "separator": "-",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": true,
+            "expected": false
+        },
+        {
+            "value": "Hello-World",
+            "separator": "-",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": false,
+            "expected": true
+        },
+        {
+            "value": "hello--world",
+            "separator": "-",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": true,
+            "expected": false
+        },
+        {
+            "value": "-hello",
+            "separator": "-",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": true,
+            "expected": false
+        },
+        {
+            "value": "hello_world",
+            "separator": "_",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": true,
+            "expected": true
+        },
+        {
+            "value": "žltý-kôň",
+            "separator": "-",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": true,
+            "expected": false
+        },
+        {
+            "value": "žltý-kôň",
+            "separator": "-",
+            "max_length": 255,
+            "unicode": true,
+            "lowercase": true,
+            "expected": true
+        },
+        {
+            "value": "hello-world",
+            "separator": "-",
+            "max_length": 5,
+            "unicode": false,
+            "lowercase": true,
+            "expected": false
+        },
+        {
+            "value": "a.b.c",
+            "separator": ".",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": true,
+            "expected": true
+        },
+        {
+            "value": "hello world",
+            "separator": "-",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": true,
+            "expected": false
+        },
+        {
+            "value": "",
+            "separator": "-",
+            "max_length": 255,
+            "unicode": false,
+            "lowercase": true,
+            "expected": true
+        }
+    ],
+    "index_names": [
+        {
+            "table": "posts",
+            "column": "slug",
+            "locale": null,
+            "index": "posts_slug_slug_unique",
+            "locale_column": null,
+            "live_column": "slug__live"
+        },
+        {
+            "table": "posts",
+            "column": "slug",
+            "locale": "en",
+            "index": "posts_slug_en_slug_unique",
+            "locale_column": "slug__en",
+            "live_column": "slug__live"
+        },
+        {
+            "table": "Posts",
+            "column": "Slug",
+            "locale": "pt-BR",
+            "index": "posts_slug_pt_br_slug_unique",
+            "locale_column": "Slug__pt_br",
+            "live_column": "Slug__live"
+        },
+        {
+            "table": "posts",
+            "column": "slug",
+            "locale": "zh_Hant_TW",
+            "index": "posts_slug_zh_hant_tw_slug_unique",
+            "locale_column": "slug__zh_hant_tw",
+            "live_column": "slug__live"
+        },
+        {
+            "table": "a_very_long_table_name_for_products_in_the_shop",
+            "column": "localized_slug",
+            "locale": "en",
+            "index": "a_very_long_table_name_for_products_in_the_shop_loc_15dbccce",
+            "locale_column": "localized_slug__en",
+            "live_column": "localized_slug__live"
+        },
+        {
+            "table": "a_very_long_table_name_for_products_in_the_shop",
+            "column": "localized_slug",
+            "locale": null,
+            "index": "a_very_long_table_name_for_products_in_the_shop_loc_54749f99",
+            "locale_column": null,
+            "live_column": "localized_slug__live"
+        }
+    ]
+}
