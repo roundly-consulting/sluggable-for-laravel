@@ -489,9 +489,11 @@ trait HasSlug
                 && $reflection->getMethod('isValidUniqueId')->invoke($this, $value) === true;
         }
 
+        // Canonical digits only: "05" would bind row 5 under a second address.
         return in_array($this->getKeyType(), ['int', 'integer'], true)
             && ctype_digit($value)
-            && strlen($value) <= 18;
+            && strlen($value) <= 18
+            && ($value === '0' || $value[0] !== '0');
     }
 
     protected function sluggableIsRedirectableRequest(): bool

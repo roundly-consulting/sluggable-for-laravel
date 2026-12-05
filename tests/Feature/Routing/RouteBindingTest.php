@@ -115,6 +115,17 @@ it('falls back to the primary key only after a miss and only for key-shaped valu
     $this->get('/articles/99999999999999999999')->assertNotFound();
 });
 
+it('falls back only to canonical keys, so one row has one address', function (): void {
+    definitionFor(Article::class, SlugDefinition::for('slug')->from('name')->routeKey()->bindByKeyFallback());
+
+    $article = Article::query()->create(['name' => 'Some Title']);
+    $id = (string) $article->id;
+
+    $this->get('/articles/'.$id)->assertOk();
+    $this->get('/articles/0'.$id)->assertNotFound();
+    $this->get('/articles/00'.$id)->assertNotFound();
+});
+
 it('checks the key shape of uuid models before falling back', function (): void {
     $thing = UuidThing::query()->create(['name' => 'Uuid Named']);
 
