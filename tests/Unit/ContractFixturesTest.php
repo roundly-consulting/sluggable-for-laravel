@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Illuminate\Support\Facades\DB;
 use RoundlyConsulting\Sluggable\Tests\Support\ContractFixtures;
 
 /**
@@ -9,6 +10,10 @@ use RoundlyConsulting\Sluggable\Tests\Support\ContractFixtures;
  * here is a contract change: regenerate with SLUGGABLE_WRITE_CONTRACT=1, then sync the twin.
  */
 it('keeps every contract fixture in step with the code', function (string $name): void {
+    if ($name === 'schema.sqlite.json' && DB::connection()->getDriverName() !== 'sqlite') {
+        $this->markTestSkipped('The schema golden is the sqlite engine\'s; the real-engine legs check the columns below.');
+    }
+
     $contents = ContractFixtures::all()[$name];
     $path = dirname(__DIR__).'/Fixtures/contract/'.$name;
 
