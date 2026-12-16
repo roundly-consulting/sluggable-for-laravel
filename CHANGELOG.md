@@ -6,6 +6,8 @@ All notable changes to `sluggable-for-laravel` are documented in this file. The 
 
 ## Unreleased
 
+## 2.0.1 - 2026-12-16
+
 ### Fixed
 
 - The key fallback of route binding takes canonical keys only: `/posts/05` no longer opens post 5.
